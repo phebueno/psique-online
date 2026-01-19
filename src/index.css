@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lato:wght@300;400;500;700&display=swap');
+
+/* Design system for psychology/psychoanalysis landing page
+   Warm, earthy tones inspired by the photo's cream/brown palette
+   All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Warm cream/beige background */
+    --background: 30 40% 96%;
+    --foreground: 25 30% 18%;
+
+    /* Cards with subtle warmth */
+    --card: 30 30% 98%;
+    --card-foreground: 25 30% 18%;
+
+    --popover: 30 30% 98%;
+    --popover-foreground: 25 30% 18%;
+
+    /* Primary: Rich warm brown (matching shirt) */
+    --primary: 20 35% 28%;
+    --primary-foreground: 30 40% 96%;
+
+    /* Secondary: Soft cream */
+    --secondary: 30 25% 90%;
+    --secondary-foreground: 25 30% 18%;
+
+    /* Muted: Warm gray */
+    --muted: 30 15% 88%;
+    --muted-foreground: 25 15% 45%;
+
+    /* Accent: Warm terracotta */
+    --accent: 18 40% 45%;
+    --accent-foreground: 30 40% 96%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 30 20% 85%;
+    --input: 30 20% 85%;
+    --ring: 20 35% 28%;
+
+    --radius: 0.5rem;
+
+    /* Typography */
+    --font-heading: 'Cormorant Garamond', serif;
+    --font-body: 'Lato', sans-serif;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 25 30% 8%;
+    --foreground: 30 20% 92%;
+
+    --card: 25 25% 12%;
+    --card-foreground: 30 20% 92%;
+
+    --popover: 25 25% 12%;
+    --popover-foreground: 30 20% 92%;
+
+    --primary: 30 30% 75%;
+    --primary-foreground: 25 30% 8%;
+
+    --secondary: 25 20% 18%;
+    --secondary-foreground: 30 20% 92%;
+
+    --muted: 25 15% 20%;
+    --muted-foreground: 30 15% 65%;
+
+    --accent: 18 35% 55%;
+    --accent-foreground: 25 30% 8%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 25 15% 22%;
+    --input: 25 15% 22%;
+    --ring: 30 30% 75%;
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
